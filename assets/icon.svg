@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="B1 Study Hub">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6a5af9"/>
+      <stop offset="0.55" stop-color="#8b7dff"/>
+      <stop offset="1" stop-color="#38c9b8"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#efedff"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="418" cy="96" r="54" fill="#ffffff" opacity="0.14"/>
+  <circle cx="86" cy="424" r="70" fill="#ffffff" opacity="0.1"/>
+  <rect x="112" y="104" width="288" height="304" rx="40" fill="url(#cover)"/>
+  <rect x="112" y="104" width="58" height="304" rx="40" fill="#4b3ee0" opacity="0.92"/>
+  <rect x="142" y="104" width="28" height="304" fill="#4b3ee0" opacity="0.92"/>
+  <path d="M214 176h126M214 224h126M214 272h84" stroke="#8b7dff" stroke-width="18" stroke-linecap="round" opacity="0.55"/>
+  <text x="278" y="374" text-anchor="middle" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="92" font-weight="800" fill="#3d2fb8">B1</text>
+  <path d="M370 128v74l-18-14-18 14v-74z" fill="#38c9b8"/>
+</svg>
