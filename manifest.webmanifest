@@ -1,0 +1,25 @@
+{
+  "name": "B1 Study Hub — Ôn thi tiếng Anh B1",
+  "short_name": "B1 Study Hub",
+  "description": "Ôn thi tiếng Anh B1: 30 câu viết lại, 10 bài viết thư, 10 chủ đề nói, 96 từ vựng, đáp án Reading & Listening 10 test, thi thử và thống kê tiến độ.",
+  "lang": "vi",
+  "dir": "ltr",
+  "start_url": "./#/dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090e1c",
+  "theme_color": "#6a5af9",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "./assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "./assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Viết lại câu", "short_name": "Viết câu", "url": "./#/writing", "icons": [{ "src": "./assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Flashcard từ vựng", "short_name": "Flashcard", "url": "./#/flashcards", "icons": [{ "src": "./assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Thi thử 45 phút", "short_name": "Thi thử", "url": "./#/mock", "icons": [{ "src": "./assets/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
