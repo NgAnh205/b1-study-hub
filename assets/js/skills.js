@@ -137,7 +137,7 @@
           ` : `
             <div class="strategy-box">${icon("sparkles")}<div><strong>Chiến lược Listening</strong><p>Đọc trước phương án, dự đoán nội dung. Part 3 cần viết đúng chính tả và giới hạn từ. Part 4 nghe kỹ từ phủ định và số liệu.</p></div></div>
             <div class="material-links">
-              <a href="${A.data.driveFile("185H7HDxyslSDlKocFlOO4F22a4uLWssJ")}" target="_blank" rel="noopener">${icon("download")} Tải Audio B1 (10 test) ${icon("external")}</a>
+              <a href="${A.data.driveFile("185H7HDxyslSDlKocFlOO4F22a4uLWssG")}" target="_blank" rel="noopener">${icon("download")} Tải Audio B1 (10 test) ${icon("external")}</a>
               <a href="${A.data.driveFile("1rziVS27qVWhUp1nlbPF-jC5t04i-9eah")}" target="_blank" rel="noopener">${icon("file")} Xem Tapescript ${icon("external")}</a>
               <a href="#/check/listening/1">${icon("check-circle")} Chấm đáp án Listening ${icon("arrow-right")}</a>
             </div>
@@ -290,7 +290,7 @@
           <section class="card side-card">
             <div class="card-head"><h3>${icon("external")} Tài liệu</h3></div>
             <a class="text-link" href="${A.data.driveFile("1S2dTmSCUHkO83Wf3SYa8GYGEWsrjxHtB")}" target="_blank" rel="noopener">Đáp án PDF gốc ${icon("external")}</a>
-            ${skill === "listening" ? `<a class="text-link" href="${A.data.driveFile("185H7HDxyslSDlKocFlOO4F22a4uLWssJ")}" target="_blank" rel="noopener">Audio B1 (ZIP) ${icon("external")}</a>` : ""}
+            ${skill === "listening" ? `<a class="text-link" href="${A.data.driveFile("185H7HDxyslSDlKocFlOO4F22a4uLWssG")}" target="_blank" rel="noopener">Audio B1 (ZIP) ${icon("external")}</a>` : ""}
           </section>
         </aside>
       </div>
